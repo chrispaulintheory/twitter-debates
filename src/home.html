@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Twitter Debates · Chris Paul</title>
+<meta name="description" content="Chris Paul’s debates on X, organized into searchable timelines and reply threads.">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#fafaf8;color:#191f28;font:1rem/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+a{color:inherit;text-decoration:none}
+header{border-bottom:1px solid #dddedf}
+main,nav{width:min(89%,1100px);margin:auto}
+nav,.brand,.entry,.portraits,.portraits span,.summary,.hero{display:flex;align-items:center}
+nav,.entry,.hero{justify-content:space-between}
+nav{height:72px;font-size:.94rem}
+.brand{gap:12px;font:600 1.3rem Georgia,serif;letter-spacing:-.04em}
+.brand svg{width:34px;overflow:visible}
+nav a:hover,.entry:hover h2{color:#2552b3}
+.hero{padding:clamp(48px,7vw,98px) 0;gap:32px}
+#wave{width:40%;flex:none}
+h1,h2{font-family:Georgia,serif;font-weight:400;letter-spacing:-.05em;line-height:1.1;margin:0}
+h1{font-size:clamp(3.2rem,6.5vw,5.4rem)}
+h1 em{color:#2552b3;font-weight:400}
+.hero p{max-width:465px;font-size:1.16rem;margin:20px 0 0;color:#505861}
+.entry{padding:38px 0;gap:32px;border-top:1px solid #bfc4cb}
+.entry:last-child{border-bottom:1px solid #dddedf}
+.summary{gap:12px;color:#606874;font:500 .8rem/1.6 ui-monospace,Menlo,monospace;letter-spacing:.05em;text-transform:uppercase}
+.summary i{background:#9096a0;width:3px;height:3px;border-radius:50%}
+h2{font-size:clamp(2rem,3.1vw,2.6rem);margin-top:15px}
+.info p{margin:10px 0 20px;color:#505861;font-size:1.06rem}
+.portraits{gap:14px;font-size:.96rem;font-weight:550}
+.portraits b{font-weight:400;color:#838b96}
+.portraits span{gap:8px}
+img{border-radius:50%;width:32px;height:32px}
+.save{color:white;background:#191f28;padding:12px 20px;font-size:.95rem;font-weight:500;border-radius:8px;flex:none}
+.entry:hover .save{background:#2552b3}
+@media(max-width:740px){
+  nav{height:60px}.brand{font-size:1.1rem;gap:8px}.brand svg{width:28px}
+  .hero{position:relative;overflow:hidden;padding:50px 0 34px}
+  #wave{position:absolute;top:4px;right:0;width:100px}
+  h1{font-size:clamp(2.6rem,11vw,4rem)}
+  .hero p,.info p{font-size:1rem}
+  .entry{display:block;padding:28px 0 34px}.summary{font-size:.72rem;gap:7px;letter-spacing:.02em}
+  .portraits{gap:9px;font-size:.88rem;flex-wrap:wrap}img{width:27px;height:27px}
+  .save{display:inline-block;margin-top:24px}
+}
+</style>
+</head>
+<body>
+<header><nav><a class="brand" href="./">{{LOGO}}Twitter Debates</a>
+<a href="https://github.com/chrispaulintheory/twitter-debates">GitHub</a></nav></header>
+<main>
+<section class="hero">
+  <div><h1>Twitter <em>Debates</em></h1>
+    <p>Chris Paul’s conversations on X. Read each exchange in order or follow a single thread.</p>
+  </div>
+  {{WAVE}}
+</section>
+<section aria-label="Debates">{{ENTRIES}}</section>
+</main>
+</body>
+</html>

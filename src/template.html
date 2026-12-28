@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#fafaf8">
+<title>{{TITLE}} · Twitter Debates</title>
+<style>/*STYLE*/</style>
+</head>
+<body id="top">
+<header><div class="wrap top">
+<a class="brand" href="../" aria-label="All debates"><svg viewBox="0 0 38 34" fill="none" stroke-width="3.4" stroke-linecap="round" aria-hidden="true"><path d="M3 8H8C20 8 18 26 30 26H35M3 15H7C16 15 14 33 29 33" stroke="#2855be"/><path d="M3 26H8C20 26 18 8 30 8H35M9 30C20 30 22 15 30 15H35" stroke="#ce542d"/></svg>Twitter Debates</a>
+<div class="tools"><button id="about">About</button><button class="save" id="download"><svg viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>Download</button></div>
+</div></header>
+<main class="wrap">
+<section class="hero">
+{{WAVE}}
+<div class="summary">{{STATS}}</div>
+<h1>{{HEADING}}</h1>
+<div id="people"></div>
+</section>
+<div class="columns">
+<aside>
+<label class="search"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.2"/><path d="m16 16 5 5"/></svg><input type="search" placeholder="Search posts" aria-label="Search posts" id="search"></label>
+<div id="filters">
+<h2>Participants</h2><div id="authors"></div>
+<h2>Threads</h2><nav id="threads" aria-label="Filter by thread"></nav>
+</div>
+<button class="mobile" id="toggle" aria-expanded="false" aria-controls="filters">Filters</button>
+</aside>
+<section id="reader">
+<div class="toolbar">
+<div class="modes">
+<button id="time" aria-pressed="true"><svg viewBox="0 0 24 24"><path d="M5 5v14M10 5h11M10 12h8M10 19h11"/><circle cx="5" cy="5" r="1.6"/><circle cx="5" cy="12" r="1.6"/><circle cx="5" cy="19" r="1.6"/></svg>Timeline</button>
+<button id="tree" aria-pressed="false"><svg viewBox="0 0 24 24"><circle cx="6" cy="5" r="2.5"/><circle cx="6" cy="19" r="2.5"/><circle cx="18" cy="6" r="2.5"/><path d="M6 8v8m12-7c0 7-12 1-12 7"/></svg>By thread</button>
+</div>
+<button id="sort">Oldest first</button>
+</div>
+<div id="status" aria-live="polite"></div>
+<div id="posts"></div>
+<footer><span>End of timeline</span><a href="#top">Back to top</a></footer>
+</section>
+</div>
+</main>
+<dialog id="panel"><button class="close" aria-label="Close">×</button><div id="content"></div></dialog>
+<script type="application/json" id="archive">/*DATA*/</script>
+<script>/*SCRIPT*/</script>
+</body></html>
