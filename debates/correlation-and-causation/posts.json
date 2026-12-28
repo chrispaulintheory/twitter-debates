@@ -4,7 +4,8 @@
     "author": "chrisp_intheory",
     "time": "2026-12-28T02:26:45.000Z",
     "text": "Still a correlation though. Not causation.",
-    "url": "https://x.com/chrisp_intheory/status/2137374665014403507"
+    "url": "https://x.com/chrisp_intheory/status/2137374665014403507",
+    "note": "Starting with the basic statistical point. People were treating a raw per-capita racial crime stat as if it automatically proved an inherent cause, and I wanted to separate the observation from the causal claim."
   },
   {
     "id": "2137377063942369296",
@@ -24,7 +25,8 @@
       "id": "2137346549982323019",
       "text": "From 1991 to 2004, did black homicide offending rates go up, down, or stay the same? And by how much?"
     },
-    "url": "https://x.com/chrisp_intheory/status/2137378366672273715"
+    "url": "https://x.com/chrisp_intheory/status/2137378366672273715",
+    "note": "Before jumping in, I checked Bureau of Justice Statistics trends and found Black homicide offending dropped ~53% between 1991 and 2004. If a rate can fall in half in 13 years, something besides fixed traits is driving it."
   },
   {
     "id": "2137380123083219436",
@@ -44,7 +46,8 @@
       "id": "2137352749092372639",
       "text": "What randomized controlled trials and natural experiments have demonstrated that improving people's living conditions, education, employment opportunities, or neighborhood environments reduces violent crime? Cite specific studies and quantify the reductions."
     },
-    "url": "https://x.com/chrisp_intheory/status/2137381960930709647"
+    "url": "https://x.com/chrisp_intheory/status/2137381960930709647",
+    "note": "She already accused me of ideological bias, so I tried to bring it back to something practical: if we have randomized controlled trials (like Chicago's One Summer Plus or Philadelphia's vacant-lot greening) that actually cut violent crime, why wouldn't we care about what causes it?"
   },
   {
     "id": "2137382512523460680",
@@ -60,7 +63,8 @@
     "time": "2026-12-28T03:07:52.000Z",
     "text": "Even if the goal is strictly to explain the gap between two groups, how those rates move over time is directly relevant to causation. If a group's homicide rate can drop by 53% in 13 years or if the Black-White ratio itself widens and narrows across different decades, cities, and",
     "replyTo": "2137382512523460680",
-    "url": "https://x.com/chrisp_intheory/status/2137385015243833581"
+    "url": "https://x.com/chrisp_intheory/status/2137385015243833581",
+    "note": "She tried to declare time-series data 'irrelevant' because she only wanted a static Black-vs.-white snapshot. I split this into two posts to explain why narrowing the variables like that is cherry-picking—watching how a gap moves over time is how you test what drives it."
   },
   {
     "id": "2137385088707068017",
@@ -68,7 +72,8 @@
     "time": "2026-12-28T03:08:10.000Z",
     "text": "socioeconomic brackets...that directly tests whether the disparity is a fixed trait or a variable driven by changing conditions. \n\nYou can't claim to be investigating causation while declaring the exact evidence that tests causation \"irrelevant.\"",
     "replyTo": "2137385015243833581",
-    "url": "https://x.com/chrisp_intheory/status/2137385088707068017"
+    "url": "https://x.com/chrisp_intheory/status/2137385088707068017",
+    "note": "Part two of the same point: you can't claim to be investigating causation while ruling out the exact evidence that tests whether a disparity is fixed or driven by changing conditions."
   },
   {
     "id": "2137387305987895609",
@@ -92,7 +97,8 @@
     "time": "2026-12-28T03:19:45.000Z",
     "text": "Genetic fallacy-dismissing scientific inquiry by associating it with socialism.\n\nStraw man-I never said per capita statistics were racist.\n\nAd hominem-accusing me of mollycoddling rather than addressing my argument.\n\nSince when is investigating causation ideological?",
     "replyTo": "2137387305987895609",
-    "url": "https://x.com/chrisp_intheory/status/2137388004595613990"
+    "url": "https://x.com/chrisp_intheory/status/2137388004595613990",
+    "note": "This is where the name-calling really kicked in—calling causal inquiry 'socialism' and 'mollycoddling.' I wasn't even sure asking questions was worth it anymore, so I named the fallacies plainly to put the evasion on the record."
   },
   {
     "id": "2137388668923113650",
@@ -100,7 +106,8 @@
     "time": "2026-12-28T03:22:24.000Z",
     "text": "Self-contradiction-you insisted that comparing Black and white crime rates was relevant. That comparison IS the disparity.\n\nStraw man-I've never dismissed the correlation. I've questioned its causal interpretation.\n\nCalling scientific inquiry communism isn't a counterargument.",
     "replyTo": "2137387602835914981",
-    "url": "https://x.com/chrisp_intheory/status/2137388668923113650"
+    "url": "https://x.com/chrisp_intheory/status/2137388668923113650",
+    "note": "Within minutes she went from insisting the Black-white comparison was the only relevant question to saying disparities only matter to communists. I wanted to pin down that contradiction before she moved the goalposts again."
   },
   {
     "id": "2137389031633936496",
@@ -120,7 +127,8 @@
       "id": "2137346549982323019",
       "text": "From 1991 to 2004, did black homicide offending rates go up, down, or stay the same? And by how much?"
     },
-    "url": "https://x.com/chrisp_intheory/status/2137389582681608532"
+    "url": "https://x.com/chrisp_intheory/status/2137389582681608532",
+    "note": "Instead of answering the substance, she pivoted to tone-policing me for pointing out her fallacies and accused me of 'fake interest.' I contrasted what I actually brought to the table (BJS data and RCTs) with her refusal to engage with a single study."
   },
   {
     "id": "2137389857919938928",
@@ -136,7 +144,8 @@
     "time": "2026-12-28T03:29:44.000Z",
     "text": "Nobody said correlation is irrelevant. I simply said correlation isn't necessarily causation and cited BJS trends and RCTs that actually reduce violent crime. \n\nCalling basic statistics \"communist-adjacent\" isn't a counterargument.",
     "replyTo": "2137389857919938928",
-    "url": "https://x.com/chrisp_intheory/status/2137390516253884668"
+    "url": "https://x.com/chrisp_intheory/status/2137390516253884668",
+    "note": "Another round of being called a 'communist-adjacent liberal.' I kept repeating my actual position clearly—I never called correlation irrelevant, only insufficient to prove causation—because she kept arguing against a caricature."
   },
   {
     "id": "2137394946776731728",
@@ -151,14 +160,16 @@
     "author": "chrisp_intheory",
     "time": "2026-12-28T03:59:17.000Z",
     "text": "Exactly. I'm bringing up other variables to expand our view of what's actually driving it...not to pretend the baseline number doesn't exist.",
-    "url": "https://x.com/chrisp_intheory/status/2137397950779441550"
+    "url": "https://x.com/chrisp_intheory/status/2137397950779441550",
+    "note": "Another user jumped in to back me up, which was a relief in the middle of the dogpile. This is the cleanest statement of my goal in the whole thread: I'm adding variables to expand our view, not to pretend the baseline number doesn't exist."
   },
   {
     "id": "2137398305718161620",
     "author": "chrisp_intheory",
     "time": "2026-12-28T04:00:41.000Z",
     "text": "No I think @WanjiruNjoya is sincerely frustrated.",
-    "url": "https://x.com/chrisp_intheory/status/2137398305718161620"
+    "url": "https://x.com/chrisp_intheory/status/2137398305718161620",
+    "note": "When another user accused Wanjiru of rage-baiting, I actually defended her. Even though she'd been calling me a communist all night, I genuinely thought she was frustrated rather than trolling."
   },
   {
     "id": "2137398393135587621",
@@ -214,7 +225,8 @@
     "time": "2026-12-28T04:41:32.000Z",
     "text": "Not an argument.",
     "replyTo": "2137400015559544976",
-    "url": "https://x.com/chrisp_intheory/status/2137408587093905620"
+    "url": "https://x.com/chrisp_intheory/status/2137408587093905620",
+    "note": "She had just brushed me off to third parties as a 'communist-adjacent liberal progressive.' There was nothing substantive to rebut, so I didn't waste energy writing an essay against an insult."
   },
   {
     "id": "2137409006528581801",
@@ -230,7 +242,8 @@
     "time": "2026-12-28T04:44:23.000Z",
     "text": "Rain -> wet ground is established cause. A raw per-capita stat is just observing wet ground and assuming you already know why its wet. And ironically, Sowell spent his career explaining gaps through age, geography, culture, institutions. Not declaring causal analysis \"dishonest.\"",
     "replyTo": "2137403008241533001",
-    "url": "https://x.com/chrisp_intheory/status/2137409301878833175"
+    "url": "https://x.com/chrisp_intheory/status/2137409301878833175",
+    "note": "Her rain-and-wet-ground analogy gets causation backwards—we know rain wets the ground from a physical mechanism, not a raw correlation. And invoking Thomas Sowell to call causal analysis 'dishonest' was ironic, since his work analyzes the variables behind group disparities."
   },
   {
     "id": "2137409803584761950",
@@ -242,7 +255,8 @@
       "id": "2137346549982323019",
       "text": "From 1991 to 2004, did black homicide offending rates go up, down, or stay the same? And by how much?"
     },
-    "url": "https://x.com/chrisp_intheory/status/2137409803584761950"
+    "url": "https://x.com/chrisp_intheory/status/2137409803584761950",
+    "note": "When she claimed I hadn't presented any arguments, I laid out the receipts in one post so anyone skimming the thread could see the contrast between the evidence I cited and the labels she threw back."
   },
   {
     "id": "2137409860291498014",
@@ -258,7 +272,8 @@
     "time": "2026-12-28T04:47:57.000Z",
     "text": "I was actually defending you from being called a rage-baiter.\n\nI think you're sincere.",
     "replyTo": "2137399096855892160",
-    "url": "https://x.com/chrisp_intheory/status/2137410201888428113"
+    "url": "https://x.com/chrisp_intheory/status/2137410201888428113",
+    "note": "Somehow she read me defending her as an 'ad hominem.' I clarified that I was sticking up for her sincerity—though even that didn't stop her from calling me dishonest two minutes later."
   },
   {
     "id": "2137410523029242245",
@@ -274,7 +289,8 @@
     "time": "2026-12-28T04:49:22.000Z",
     "text": "You're replying to the wrong person? \n\nI didn't post any laughing emojis. I just said I'm bringing in other variables to understand what drives the baseline.",
     "replyTo": "2137399776841003113",
-    "url": "https://x.com/chrisp_intheory/status/2137410555988357398"
+    "url": "https://x.com/chrisp_intheory/status/2137410555988357398",
+    "note": "She was firing off replies so fast she mixed me up with another user who had posted laughing emojis. It underscored how little she was actually reading my tweets before attacking them."
   },
   {
     "id": "2137410746363281570",
@@ -298,14 +314,16 @@
     "time": "2026-12-28T04:51:57.000Z",
     "text": "When you run out of arguments, deploy the reaction pic.",
     "replyTo": "2137398393135587621",
-    "url": "https://x.com/chrisp_intheory/status/2137411208341082135"
+    "url": "https://x.com/chrisp_intheory/status/2137411208341082135",
+    "note": "She replied to my contradiction callout with a mocking quote and a smiling reaction photo. Rather than taking the bait, I just called it out for what it was."
   },
   {
     "id": "2137411598088360180",
     "author": "chrisp_intheory",
     "time": "2026-12-28T04:53:30.000Z",
     "text": "Mexico (~2% Black) has a homicide rate around 25/100k. El Salvador (<1% Black) was murder capital of the world at 100+/100k. Meanwhile, majority-Black nations like Ghana and Senegal have lower homicide rates than the US.  Common denominator is cartels, weak institutions, not race",
-    "url": "https://x.com/chrisp_intheory/status/2137411598088360180"
+    "url": "https://x.com/chrisp_intheory/status/2137411598088360180",
+    "note": "Another commenter claimed Black people were the 'common denominator' in homicide rates across the Americas and Africa. I brought in cross-national comparisons to show that institutional collapse and cartels—not race—track extreme homicide rates."
   },
   {
     "id": "2137413919224615092",
@@ -314,7 +332,8 @@
     "text": "Umbrellas also correlate with wet ground. We know rain causes it because we have a direct physical mechanism and controlled tests...not because we stopped at a correlation.",
     "replyTo": "2137403679435325565",
     "quote": "2137409301878833175",
-    "url": "https://x.com/chrisp_intheory/status/2137413919224615092"
+    "url": "https://x.com/chrisp_intheory/status/2137413919224615092",
+    "note": "She doubled down on the rain joke with a goofy emoji. The umbrella counterexample shows why her analogy fails: two things can correlate tightly with wet ground without causing it, which is why you need mechanisms and controlled tests."
   },
   {
     "id": "2137414234833330204",
@@ -322,7 +341,8 @@
     "time": "2026-12-28T05:03:59.000Z",
     "text": "Discrimination and Disparities (2018) Explains why outcome gaps arise from age, geography, family structure, and culture rather than defaulting to a single cause.\n\nWealth, Poverty and Politics (2015) Breaks down group and national disparities using geographic, cultural, social,",
     "replyTo": "2137409860291498014",
-    "url": "https://x.com/chrisp_intheory/status/2137414234833330204"
+    "url": "https://x.com/chrisp_intheory/status/2137414234833330204",
+    "note": "She accused me of making up Sowell's work and asked 'Are you some kind of progressive?' I paused to double-check I wasn't misremembering his books, then cited three of them directly so it wasn't just my word against hers."
   },
   {
     "id": "2137414302760087673",
@@ -330,7 +350,8 @@
     "time": "2026-12-28T05:04:15.000Z",
     "text": "and political factors.\n\nBlack Rednecks and White Liberals (2005) Traces behavioral and cultural disparities to historical regional roots, explicitly rejecting genetic explanations.",
     "replyTo": "2137414234833330204",
-    "url": "https://x.com/chrisp_intheory/status/2137414302760087673"
+    "url": "https://x.com/chrisp_intheory/status/2137414302760087673",
+    "note": "Continuing the Sowell citations—especially Black Rednecks and White Liberals, where Sowell explicitly traces behavioral disparities to historical regional roots rather than genetics."
   },
   {
     "id": "2137415824248090847",
@@ -339,7 +360,8 @@
     "text": "????? WRONG THREAD",
     "replyTo": "2137411141122797657",
     "quote": "2137414234833330204",
-    "url": "https://x.com/chrisp_intheory/status/2137415824248090847"
+    "url": "https://x.com/chrisp_intheory/status/2137415824248090847",
+    "note": "She jumped into the unrelated laughing-emoji thread to repeat her Sowell accusation and ask 'Are you some kind of progressive liberal?' again. I flagged the thread mix-up and quote-tweeted my actual Sowell citations right back at her."
   },
   {
     "id": "2137416147154674164",
@@ -363,7 +385,8 @@
     "time": "2026-12-28T05:14:14.000Z",
     "text": "And how does he show disparities don't prove discrimination? \n\nBy explaining the actual variables that drive them.\n\nAge, geography, culture, family structure, institutions...That's literally the entire book.",
     "replyTo": "2137416430362742873",
-    "url": "https://x.com/chrisp_intheory/status/2137416813801861180"
+    "url": "https://x.com/chrisp_intheory/status/2137416813801861180",
+    "note": "She tried to split hairs—saying Sowell only argues disparities don't prove discrimination, not what drives them. Those are two sides of the same coin: the whole way he refutes single-cause discrimination claims is by walking through the multivariate causes."
   },
   {
     "id": "2137417440967770480",
@@ -371,7 +394,8 @@
     "time": "2026-12-28T05:16:43.000Z",
     "text": "You just conceded my argument. \n\nPointing to family structure, education, and health to explain why Ghana and Senegal have lower homicide rates than the US literally proves it's driven by social and environmental variables, not race. AGAIN-nobody ever doubted the per-capita stat.",
     "replyTo": "2137416147154674164",
-    "url": "https://x.com/chrisp_intheory/status/2137417440967770480"
+    "url": "https://x.com/chrisp_intheory/status/2137417440967770480",
+    "note": "A huge inadvertent concession: to explain away Ghana and Senegal having lower homicide rates than the US, she pointed to father absence, education, and health—proving my exact point that social and environmental variables drive the gap."
   },
   {
     "id": "2137417578519679414",
@@ -395,7 +419,8 @@
     "time": "2026-12-28T05:19:27.000Z",
     "text": "I think so? \n\nSaying someone is sincerely frustrated is obviously better than calling them a dishonest troll. One means you actually believe what you're saying.",
     "replyTo": "2137410746363281570",
-    "url": "https://x.com/chrisp_intheory/status/2137418127164236039"
+    "url": "https://x.com/chrisp_intheory/status/2137418127164236039",
+    "note": "She twisted me calling her 'sincerely frustrated' into another accusation of dishonesty and another 'Are you some kind of progressive?' I was honestly baffled—calling someone sincere instead of a troll is a compliment."
   },
   {
     "id": "2137418308261441737",
@@ -426,7 +451,8 @@
     "time": "2026-12-28T05:29:10.000Z",
     "text": "Read page vii of Discrimination and Disparities",
     "replyTo": "2137417578519679414",
-    "url": "https://x.com/chrisp_intheory/status/2137420574016377217"
+    "url": "https://x.com/chrisp_intheory/status/2137420574016377217",
+    "note": "She kept insisting I was lying about Sowell, so I gave her the exact page number from the preface of Discrimination and Disparities where he lays out the thesis of the book."
   },
   {
     "id": "2137420763640836382",
@@ -434,7 +460,8 @@
     "time": "2026-12-28T05:29:56.000Z",
     "text": "His target is fallacy that statistical disparities imply \"either biased treatment...or genetic deficiencies.\" He then spends whole book showing how age, geography, birth order, family structure, institutions produce those gaps. Explaining what drives success is explaining the gap",
     "replyTo": "2137420574016377217",
-    "url": "https://x.com/chrisp_intheory/status/2137420763640836382"
+    "url": "https://x.com/chrisp_intheory/status/2137420763640836382",
+    "note": "Quoting Sowell's own words from page vii to show he rejects both simplistic bias claims and genetic-deficiency claims, and spends the rest of the book unpacking the actual variables behind disparities."
   },
   {
     "id": "2137421081287819671",
@@ -459,7 +486,8 @@
     "time": "2026-12-28T05:32:44.000Z",
     "text": "Ok. You just posted a screenshot saying \"the statistical evidence that disparities exist does not, by itself, establish causality\" and that omitting crucial variables turns \"accurate statistics into traps.\" \n\nI agree with that.",
     "replyTo": "2137421081287819671",
-    "url": "https://x.com/chrisp_intheory/status/2137421470536233416"
+    "url": "https://x.com/chrisp_intheory/status/2137421470536233416",
+    "note": "Peak irony of the debate: she posted a screenshot of Sowell to prove me wrong, and the passage literally says statistical disparities don't establish causality and omitting crucial variables turns accurate stats into traps—my exact opening point."
   },
   {
     "id": "2137421800082637204",
@@ -467,7 +495,8 @@
     "time": "2026-12-28T05:34:03.000Z",
     "text": "You skipped the actual quote on page vii.\n\nSowell explicitly names both \"biased treatment\" and \"genetic deficiencies\" as the fallacy. \n\nAnd if those variables show discrimination alone doesn't explain disparities, they show genetics alone doesn't either.",
     "replyTo": "2137421294719365235",
-    "url": "https://x.com/chrisp_intheory/status/2137421800082637204"
+    "url": "https://x.com/chrisp_intheory/status/2137421800082637204",
+    "note": "She tried to claim Sowell's multivariate argument only applies against discrimination. I pointed out she skipped the page vii quote where he explicitly puts 'biased treatment' and 'genetic deficiencies' in the exact same bucket."
   },
   {
     "id": "2137421938738016302",
@@ -483,7 +512,8 @@
     "time": "2026-12-28T05:36:37.000Z",
     "text": "Notice you didn't refute a single one of those three book. \n\njust \"you're dishonest\" and your 4th/5th(?) copy-paste of \"are you a progressive liberal?\"",
     "replyTo": "2137417935274577938",
-    "url": "https://x.com/chrisp_intheory/status/2137422448874459231"
+    "url": "https://x.com/chrisp_intheory/status/2137422448874459231",
+    "note": "By this point the repetition was exhausting—instead of engaging with any of the three Sowell books I cited, she was on her fourth or fifth copy-paste of 'are you a progressive liberal?' I called out the pattern directly."
   },
   {
     "id": "2137423192289636616",
@@ -491,7 +521,8 @@
     "time": "2026-12-28T05:39:35.000Z",
     "text": "Not a straw man. \n\nYou mocking \"correlation is not causation\" while calling any attempt to explain the gap \"dishonest\" and \"communism\" IS arguing to stop at the correlation. \n\nI'm just pointing out the implication of your own tweets.",
     "replyTo": "2137418669806457111",
-    "url": "https://x.com/chrisp_intheory/status/2137423192289636616"
+    "url": "https://x.com/chrisp_intheory/status/2137423192289636616",
+    "note": "She accused me of straw-manning her by saying nobody argued to stop at correlations. I stopped to check if I was being unfair—and realized that mocking 'correlation is not causation' while calling causal inquiry 'communism' functionally is stopping at the correlation."
   },
   {
     "id": "2137425069592744429",
@@ -507,7 +538,8 @@
     "time": "2026-12-28T05:50:16.000Z",
     "text": "Quote a single tweet where I said to ignore per-capita statistics. I said a raw stat doesn't prove causation on its own which is literally what your own Thomas Sowell screenshot said.",
     "replyTo": "2137418308261441737",
-    "url": "https://x.com/chrisp_intheory/status/2137425880754569691"
+    "url": "https://x.com/chrisp_intheory/status/2137425880754569691",
+    "note": "She told others I was telling Black people to ignore per-capita statistics. Rather than letting that smear sit unchallenged, I asked her to quote a single tweet where I said that—and pointed back to her own Sowell screenshot."
   },
   {
     "id": "2137426865669415187",
@@ -515,7 +547,8 @@
     "time": "2026-12-28T05:54:10.000Z",
     "text": "A correlation alone only tells you a gap exists.\n\nFiguring out why it exists is the exact thing you've been calling \"communism\" all night.",
     "replyTo": "2137425069592744429",
-    "url": "https://x.com/chrisp_intheory/status/2137426865669415187"
+    "url": "https://x.com/chrisp_intheory/status/2137426865669415187",
+    "note": "She retreated to a vague motte-and-bailey: 'the correlation is telling us something important about crime.' I wanted to corner that vagueness—a raw correlation only shows a gap exists; investigating why is what she'd spent hours mocking."
   },
   {
     "id": "2137427639996735923",
@@ -523,7 +556,8 @@
     "time": "2026-12-28T05:57:15.000Z",
     "text": "Your own quote of Jennifer Doleac refutes your summary of her. She wrote \"If discrimination is due to simple animus...\" -a standard economic distinction between animus and risk, not a claim that there's \"no obvious reason\" to avoid hiring a serial thief.",
     "replyTo": "2137421938738016302",
-    "url": "https://x.com/chrisp_intheory/status/2137427639996735923"
+    "url": "https://x.com/chrisp_intheory/status/2137427639996735923",
+    "note": "She linked her Mises.org article as her 'full argument,' so I actually read it. Right away I caught her misrepresenting economist Jennifer Doleac's conditional distinction between animus and risk as if Doleac saw no reason to hesitate hiring a serial thief."
   },
   {
     "id": "2137427810885263775",
@@ -531,7 +565,8 @@
     "time": "2026-12-28T05:57:56.000Z",
     "text": "Then your piece contradicts itself on data. First it praises Sowell's correlations for \"testing the hypothesis\" & faults the WEF for ignoring them-then ends by quoting Shostak to say correlations can never establish causality. If data can't prove causation, Sowell's can't either",
     "replyTo": "2137427639996735923",
-    "url": "https://x.com/chrisp_intheory/status/2137427810885263775"
+    "url": "https://x.com/chrisp_intheory/status/2137427810885263775",
+    "note": "Second flaw in her article: she praises Sowell's correlations for testing hypotheses in the middle, then quotes Frank Shostak at the end to say correlations can never establish causality. You can't use both standards selectively."
   },
   {
     "id": "2137427883228590145",
@@ -547,7 +582,8 @@
     "time": "2026-12-28T05:58:31.000Z",
     "text": "Third.\n\nTreating variables like education or employment as competing explanations against discrimination is a false dichotomy. \n\nDownstream effects of historical or ongoing discrimination are mediating variables, not independent proof that discrimination isn't a cause.",
     "replyTo": "2137427810885263775",
-    "url": "https://x.com/chrisp_intheory/status/2137427960391250162"
+    "url": "https://x.com/chrisp_intheory/status/2137427960391250162",
+    "note": "Third flaw in her article: treating downstream outcomes like education or employment as mutually exclusive alternatives to discrimination ignores how mediating variables work in causal analysis."
   },
   {
     "id": "2137428353866924421",
@@ -564,7 +600,8 @@
     "time": "2026-12-28T06:01:04.000Z",
     "text": "Not an argument.",
     "replyTo": "2137428353866924421",
-    "url": "https://x.com/chrisp_intheory/status/2137428602379730974"
+    "url": "https://x.com/chrisp_intheory/status/2137428602379730974",
+    "note": "After I read her article and wrote three specific, quoted critiques, she screenshotted them and just said 'All this is wrong.' No engagement with a single point—so I gave it the short reply it deserved."
   },
   {
     "id": "2137429071466578251",
@@ -580,7 +617,8 @@
     "time": "2026-12-28T06:03:07.000Z",
     "text": "Observing that Group A tends to have more of Outcome B is literally what a correlation is.\n\nWhether you see it in a dataset or \"with your own eyes.\" \n\nWhat is the \"something important\" you think it's telling us?",
     "replyTo": "2137427883228590145",
-    "url": "https://x.com/chrisp_intheory/status/2137429117679325288"
+    "url": "https://x.com/chrisp_intheory/status/2137429117679325288",
+    "note": "Seven minutes after saying correlation tells us 'something important,' she claimed seeing a gap 'with your own eyes' has nothing to do with correlation. I corrected the basic definition and pressed her to finally state what 'something important' she was implying."
   },
   {
     "id": "2137431106287026248",
@@ -588,7 +626,8 @@
     "time": "2026-12-28T06:11:01.000Z",
     "text": "Fallacies in your mises article: \n1. Straw man (Doleac) \n2. Bulverism (motive-guessing) \n3. False dichotomy (ignoring mediators) \n4. False equivalence (stats vs. causal inference) 5. Contradiction (Sowell vs. Shostak) \n6. Begging the question \n7. Hasty generalization",
     "replyTo": "2137429071466578251",
-    "url": "https://x.com/chrisp_intheory/status/2137431106287026248"
+    "url": "https://x.com/chrisp_intheory/status/2137431106287026248",
+    "note": "Since she dismissed my three-tweet critique as 'only straw men,' I condensed all seven structural flaws I found in her Mises article into a single numbered list so they were impossible to brush past."
   },
   {
     "id": "2137431847739302012",
@@ -606,7 +645,8 @@
     "text": "",
     "replyTo": "2137394946776731728",
     "quote": "2137421800082637204",
-    "url": "https://x.com/chrisp_intheory/status/2137432366482391103"
+    "url": "https://x.com/chrisp_intheory/status/2137432366482391103",
+    "note": "I went back to her earlier Sowell quote-tweet and dropped my page vii rebuttal right underneath it, so readers seeing her Sowell thread would also see the exact passage she left out."
   },
   {
     "id": "2137432932646314452",
@@ -615,7 +655,8 @@
     "text": "You're ignoring my criticism.",
     "replyTo": "2137429071466578251",
     "quote": "2137427639996735923",
-    "url": "https://x.com/chrisp_intheory/status/2137432932646314452"
+    "url": "https://x.com/chrisp_intheory/status/2137432932646314452",
+    "note": "Instead of answering my Doleac critique, she replied with her mocking reaction pic again and claimed I hadn't made any arguments. I quote-tweeted my specific Doleac breakdown directly to keep the spotlight on what she was dodging."
   },
   {
     "id": "2137433886330405141",
@@ -631,7 +672,8 @@
     "time": "2026-12-28T06:25:11.000Z",
     "text": "My tweet quoted your own article to show your summary of Doleac contradicts your own block quote.",
     "replyTo": "2137433886330405141",
-    "url": "https://x.com/chrisp_intheory/status/2137434667666329661"
+    "url": "https://x.com/chrisp_intheory/status/2137434667666329661",
+    "note": "She kept claiming I was just 'screaming logical fallacies!' without reading anything—even though the tweet she replied to didn't use that phrase and quoted her own article verbatim. I stripped it down to one plain factual sentence."
   },
   {
     "id": "2137435087386058767",
@@ -647,7 +689,8 @@
     "time": "2026-12-28T06:33:24.000Z",
     "text": "Jennifer Doleac (misspelled \"Dolec\" in your piece) is the economist who proved \"Ban the Box\" backfired and explicitly agreed with Sowell on unintended consequences in that very review. You turned an economist famous for showing a hiring ban failed into a caricature demanding one.",
     "replyTo": "2137435087386058767",
-    "url": "https://x.com/chrisp_intheory/status/2137436735365849208"
+    "url": "https://x.com/chrisp_intheory/status/2137436735365849208",
+    "note": "I dug into Jennifer Doleac's actual research and found the ultimate irony: Doleac is the economist famous for proving 'Ban the Box' backfired and explicitly agreeing with Sowell on unintended consequences. Wanjiru misspelled her name and turned her thesis upside down."
   },
   {
     "id": "2137454372288119213",
@@ -688,7 +731,8 @@
     "time": "2026-12-28T17:29:14.000Z",
     "text": "Notice you skipped the 53% BJS drop, the peer-reviewed studies, the RCTs, and the historical data just to argue semantics about whether the author of Discrimination and Disparities explains disparities.",
     "replyTo": "2137410523029242245",
-    "url": "https://x.com/chrisp_intheory/status/2137601782931234972"
+    "url": "https://x.com/chrisp_intheory/status/2137601782931234972",
+    "note": "Coming back to the thread the next morning, I noticed she had completely bypassed every piece of empirical evidence I cited in #29 just to keep nitpicking one phrase about Thomas Sowell. I called out the dodge."
   },
   {
     "id": "2137602902076375319",
@@ -696,7 +740,8 @@
     "time": "2026-12-28T17:33:41.000Z",
     "text": "After hours of hiding behind Thomas Sowell and \"statistical reality,\" Wanjiru finally just said it out loud.\n\n\"I haven't pretended to be against discrimination.\"",
     "replyTo": "2137454372288119213",
-    "url": "https://x.com/chrisp_intheory/status/2137602902076375319"
+    "url": "https://x.com/chrisp_intheory/status/2137602902076375319",
+    "note": "In a side reply to another user who asked about treating people as individuals, she dropped the mask and wrote 'I haven't pretended to be against discrimination.' I wanted to highlight that admission directly."
   },
   {
     "id": "2137603896818418161",
@@ -712,7 +757,8 @@
     "time": "2026-12-28T17:45:14.000Z",
     "text": "You literally wrote \"the relevant question is how the black rate compares to the white rate,\" then two tweets later said \"disparities are only of importance to communists.\" \n\nPointing out that your own tweets contradict each other isn't \"screaming fallacies\"",
     "replyTo": "2137420031428542909",
-    "url": "https://x.com/chrisp_intheory/status/2137605809035231518"
+    "url": "https://x.com/chrisp_intheory/status/2137605809035231518",
+    "note": "She was still trying to dismiss my earlier pushback as 'screaming fallacies.' Putting her two contradictory tweets side by side in one reply made it obvious I was quoting her own words, not inventing labels."
   },
   {
     "id": "2137606556086935634",
@@ -720,7 +766,8 @@
     "time": "2026-12-28T17:48:12.000Z",
     "text": "You literally wrote that Doleac thinks there's \"no obvious reason why you should hesitate to employ a serial thief.\" \n\nIn her own paper she wrote ex-offenders' past behavior is a \"valid concern for employers\" and proved Ban the Box backfired.",
     "replyTo": "2137583156802789759",
-    "url": "https://x.com/chrisp_intheory/status/2137606556086935634"
+    "url": "https://x.com/chrisp_intheory/status/2137606556086935634",
+    "note": "She accused me of creating a caricature while reposting her reaction meme. I quoted both her exact 'serial thief' line and Doleac's actual paper side by side so the misrepresentation couldn't be hand-waved away."
   },
   {
     "id": "2137607015816216849",
@@ -728,7 +775,8 @@
     "time": "2026-12-28T17:50:02.000Z",
     "text": "There's a huge difference between opposing anti-discrimination laws (freedom of association) and endorsing racial stereotyping based on a small minority's crime stats. \n\nAnd quoting Sowell's page vii where he rejects both bias and genetics as sole causes isn't \"socialism\".",
     "replyTo": "2137603896818418161",
-    "url": "https://x.com/chrisp_intheory/status/2137607015816216849"
+    "url": "https://x.com/chrisp_intheory/status/2137607015816216849",
+    "note": "She tried to pivot her discrimination admission into a libertarian point about opposing anti-discrimination laws while calling me a socialist again. I drew the line clearly: freedom of association is not the same thing as racial stereotyping."
   },
   {
     "id": "2137607489688322211",
@@ -744,7 +792,8 @@
     "time": "2026-12-28T17:54:19.000Z",
     "text": "It's a verbatim quote from your own article.\n\nAnyone can search for \"serial thief\" on your Mises page.\n\nCalling your own published text a \"lie\" and yelling \"socialist\" is just admitting you can't defend it.",
     "replyTo": "2137607489688322211",
-    "url": "https://x.com/chrisp_intheory/status/2137608097678127174"
+    "url": "https://x.com/chrisp_intheory/status/2137608097678127174",
+    "note": "She called my verbatim quote of her own published article 'lies' and went right back to yelling 'socialist.' At that point, the only thing left to do was tell readers to Ctrl+F her own page."
   },
   {
     "id": "2137608285239054446",
@@ -753,7 +802,8 @@
     "text": "",
     "replyTo": "2137608097678127174",
     "image": "054446",
-    "url": "https://x.com/chrisp_intheory/status/2137608285239054446"
+    "url": "https://x.com/chrisp_intheory/status/2137608285239054446",
+    "note": "I posted the screenshot directly from her Mises.org article so nobody even had to click over to verify the verbatim 'serial thief' quote—and the 'Dolec' misspelling—with their own eyes."
   },
   {
     "id": "2137617178581233909",
@@ -761,7 +811,8 @@
     "time": "2026-12-28T18:30:25.000Z",
     "text": "Also, when are you going to fix the misspelling of Doleac's (@jenniferdoleac) name?",
     "replyTo": "2137608285239054446",
-    "url": "https://x.com/chrisp_intheory/status/2137617178581233909"
+    "url": "https://x.com/chrisp_intheory/status/2137617178581233909",
+    "note": "A little parting needle after hours of being called dishonest and a liar—tagging Jennifer Doleac directly and asking when she'd fix the typo in her own published piece."
   },
   {
     "id": "2137656631433593340",
@@ -769,6 +820,7 @@
     "time": "2026-12-28T21:07:11.000Z",
     "text": "Why are you afraid to expand on \"something important\"?",
     "replyTo": "2137429117679325288",
-    "url": "https://x.com/chrisp_intheory/status/2137656631433593340"
+    "url": "https://x.com/chrisp_intheory/status/2137656631433593340",
+    "note": "Hours later, she still hadn't answered the core question from #71. For all the insistence that raw racial crime correlations tell us 'something important,' she never once said plainly what conclusion she wanted people to draw."
   }
 ]

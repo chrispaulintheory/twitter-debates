@@ -56,6 +56,7 @@ function build(slug) {
       assert(Object.hasOwn(meta.participants,p.earlierQuote.author||p.author));
     }
     if(p.article) assert.equal(new URL(p.article.url).protocol,'https:');
+    if(p.note!==undefined) assert(typeof p.note==='string' && p.note.trim().length>0,'Invalid note for '+p.id);
     assert(p.text || p.quote || p.externalQuote || p.image || p.earlierQuote || p.article);
     assert.equal(p.url,'https://x.com/'+p.author+'/status/'+p.id);
     seen.add(p.id);

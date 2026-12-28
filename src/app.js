@@ -25,7 +25,9 @@ const date=fmt({weekday:'long',month:'short',day:'numeric'});
 const shortDay=fmt({month:'short',day:'numeric'});
 const clock=fmt({hour:'numeric',minute:'2-digit'});
 const precise=fmt({dateStyle:'medium',timeStyle:'long'});
-let speaker='',thread=0,query='',grouped=false,reverse=false;
+let speaker='',thread=0,query='',grouped=false,reverse=false,showNotes=true;
+const hasNotes=idx.some(r=>r.note);
+if(hasNotes){document.body.classList.add('has-notes');$('notes').hidden=false;}
 const num=r=>'#'+String(r.n).padStart(2,'0');
 const svg=path=>`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${path}"/></svg>`;
 const xIcon=svg('M18.9 2H22l-7.3 8.4L23 22h-6.6l-5.2-7.1L5 22H1.9l7.8-8.9L1.6 2h6.8l4.7 6.3L18.9 2zm-1.1 18h1.8L7.4 3.9H5.5z');
@@ -60,6 +62,7 @@ function renderPost(r){
   const next=r.children.filter(n=>n!==r.n+1||r.children.length>1);
   return `<article id="post-${r.n}" tabindex="-1" style="--accent:${p.color}">
     <img class="avatar" src="${p.img}" alt="">
+    <div class="post-body">
     <div class="meta"><a class="name" ${external} href="https://x.com/${r.author}">${p.name}</a><span class="handle">@${r.author}</span>
     <time datetime="${r.time}" title="${precise.format(dt)}">${clock.format(dt)}${grouped?' · '+shortDay.format(dt):''}</time>
     <a class="original" ${external} href="${r.url}" title="Open ${num(r)} on X" aria-label="Open post ${r.n} on X"><span class="number">${num(r)}</span>${xIcon}</a></div>
@@ -69,15 +72,21 @@ function renderPost(r){
     ${r.image?`<button class="attach" data-image="${r.image}" aria-label="Enlarge attachment"><img src="${images[r.image]}" alt="${alt[r.image]}"></button>`:''}
     ${r.article?`<a class="quote" ${external} href="${r.article.url}"><b>${esc(r.article.publisher||'Linked article')}</b>${highlight(r.article.title)}</a>`:''}
     ${next.map(n=>`<button class="children" data-go="${n}">View reply ${num(idx[n-1])}</button>`).join('')}
+    </div>
+    ${r.note?`<div class="note" role="note"><b>Author’s note</b>${highlight(r.note)}</div>`:''}
   </article>`;
 }
 function render(){
   $('time').setAttribute('aria-pressed',!grouped);
   $('tree').setAttribute('aria-pressed',grouped);
+  if(hasNotes){
+    $('notes').setAttribute('aria-pressed',showNotes);
+    document.body.classList.toggle('notes-hidden',!showNotes);
+  }
   $('sort').textContent=reverse?'Newest first':'Oldest first';
   $('sort').classList.toggle('rev',reverse);
   const rows=idx.filter(r=>(!thread||r.group===thread)&&(!speaker||speaker===r.author)&&
-    [r.text,r.article?.title,r.earlierQuote?.text,byId.get(r.quote)?.text,people[r.author].name,r.author].filter(Boolean).join(' ').toLowerCase().includes(query));
+    [r.text,showNotes?r.note:'',r.article?.title,r.earlierQuote?.text,byId.get(r.quote)?.text,people[r.author].name,r.author].filter(Boolean).join(' ').toLowerCase().includes(query));
   if(reverse)rows.reverse();
   const label=[titles[thread],people[speaker]?.name,rows.length+' post'+(rows.length===1?'':'s')].filter(Boolean).join(' · ');
   $('status').innerHTML=thread||speaker||query?`<div class="bar"><span>${label}</span><button id="clear">Clear filters</button></div>`:'';
@@ -124,6 +133,7 @@ $('filters').onclick=e=>{
 $('search').oninput=e=>{query=e.target.value.toLowerCase().trim();render();if($('reader').getBoundingClientRect().top<0)topOfFeed()};
 $('time').onclick=()=>{grouped=false;render();topOfFeed()};
 $('tree').onclick=()=>{grouped=true;render();topOfFeed()};
+$('notes').onclick=()=>{showNotes=!showNotes;render()};
 $('sort').onclick=()=>{reverse=!reverse;render();topOfFeed()};
 $('status').onclick=e=>{if(e.target.id==='clear'){reset();topOfFeed()}};
 $('posts').onclick=e=>{
@@ -139,6 +149,7 @@ $('about').onclick=()=>panel(`<h2>About this archive</h2>
 <p>${esc(meta.summary)} This record starts with <button data-first>post #01</button> and ends with <button data-last>post ${num(idx.at(-1))}</button>.</p>
 <p>It includes direct exchanges, their follow-ups and the posts that started their side conversations. Other authors’ posts are omitted. Earlier quotes appear only inside the posts that cite them.</p>
 <p>The threads follow reply links between the two accounts. Titles are editorial guides. Post numbers stay in time order in both views. Times use Mountain Time (Denver).</p>
+${hasNotes?'<p>Margin notes beside Chris Paul’s posts are author commentary explaining his reasoning during the exchange. Use the Notes button in the toolbar to show or hide them.</p>':''}
 <p>Captured from visible X conversations and both profiles on ${esc(meta.captured)}. Deleted, hidden or unavailable posts may be missing. Select the X beside any entry to see its original.</p>`);
 $('content').onclick=e=>{
   const b=e.target.closest('button');if(b){$('panel').close();jump(b.hasAttribute('data-first')?1:idx.length)}

@@ -9,7 +9,7 @@ button:hover,a:hover{color:var(--blue)}
 button svg,.search svg,.meta svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round;flex-shrink:0}
 .wrap{max-width:1100px;width:89%;margin:auto}
 header{border-bottom:1px solid var(--rule)}
-.top,.tools,.brand,#people,.summary,.toolbar,.modes,.person,.meta,footer,.day,.filter,.row,.bar{display:flex;align-items:center}
+.top,.tools,.brand,#people,.summary,.toolbar,.modes,.controls,.person,.meta,footer,.day,.filter,.row,.bar{display:flex;align-items:center}
 .top,.toolbar,footer,.filter,.bar{justify-content:space-between}
 .top{height:72px}
 .brand{font-family:Georgia,serif;font-size:1.3rem;font-weight:600;letter-spacing:-.04em;gap:12px}
@@ -46,6 +46,10 @@ aside h2{margin:28px 10px 9px;font-weight:600;letter-spacing:.1em}
 .modes{gap:27px;height:100%}
 .modes button{height:100%;color:var(--muted);font-weight:500;font-size:.96rem;border-bottom:2px solid transparent}
 .modes [aria-pressed=true]{color:var(--blue);border-color:var(--blue)}
+.controls{gap:18px}
+#notes{color:var(--muted);font-weight:500;padding:5px 10px;border-radius:6px;gap:6px}
+#notes[hidden]{display:none}
+#notes[aria-pressed=true]{color:var(--blue);background:#e8eefb}
 #sort{color:var(--muted);gap:7px}
 #sort:after{content:"";width:6px;height:6px;border:solid currentColor;border-width:0 1.5px 1.5px 0;transform:rotate(45deg);margin:-3px 3px 0}
 #sort.rev:after{transform:rotate(225deg);margin-top:4px}
@@ -70,6 +74,16 @@ article:has(+article):after{content:"";position:absolute;top:76px;bottom:-18px;l
 .attach img{display:block;max-width:100%;max-height:360px;border-radius:10px;border:1px solid var(--rule)}
 .quote{display:block;width:100%;margin-top:15px;border:1px solid var(--rule);border-left:3px solid var(--accent,#8992a1);border-radius:0 9px 9px 0;background:#fff;padding:13px 17px;text-align:left;white-space:pre-wrap;overflow-wrap:anywhere;font-size:.95rem}
 .quote b{display:block;color:var(--muted);font-size:.82rem;margin-bottom:5px;font-weight:550}
+.post-body{min-width:0}
+.note{margin-top:14px;padding:11px 14px;border-left:2.5px solid #b6cbf5;border-radius:0 8px 8px 0;background:#f3f6fc;font-size:.88rem;line-height:1.5;color:#3d4654;white-space:pre-wrap;overflow-wrap:anywhere}
+.note b{display:block;font:600 .7rem/1.4 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--blue);margin-bottom:4px}
+body.notes-hidden .note{display:none}
+@media(min-width:1100px){
+body.has-notes:not(.notes-hidden) .wrap{max-width:1320px;width:93%}
+body.has-notes:not(.notes-hidden) article{display:grid;grid-template-columns:minmax(0,1fr) 275px;column-gap:clamp(28px,3.2vw,46px);align-items:start}
+body.has-notes:not(.notes-hidden) article+article:before{right:calc(275px + clamp(28px,3.2vw,46px))}
+body.has-notes:not(.notes-hidden) .note{margin-top:2px;background:#f5f7fb}
+}
 h3{font:normal 1.7rem Georgia,serif;letter-spacing:-.025em;margin:32px 0 0}
 .bar{margin-top:20px;font-size:.92rem;color:var(--muted);gap:12px;flex-wrap:wrap}
 .bar button,.row a{color:var(--blue)}
@@ -94,6 +108,6 @@ dialog.photo{padding:0;max-width:94vw}
 .modes{gap:17px}.modes button{font-size:.89rem;gap:5px}#sort{font-size:.82rem}
 .day{margin:22px 0 0}.avatar{width:34px;height:34px;top:21px}article{padding:20px 0 19px 46px}article+article:before{left:46px}article:has(+article):after{top:61px;left:16px;bottom:-15px}.meta{gap:6px}.name{font-size:.942rem}.meta time{font-size:.77rem}.original{gap:8px}.number{font-size:.74rem}.original svg{height:13px;width:13px}.text{font-size:1rem;line-height:1.5}.parent{font-size:.8rem}.quote{padding:10px 12px}
 }
-@media(max-width:400px){.modes svg,.save svg{display:none}.brand{font-size:1rem}.tools{gap:10px}.number{font-size:.75rem}.original{gap:4px}.meta{column-gap:7px}.summary{font-size:.69rem}.person{font-size:.8rem}.meta{gap:4px}}
+@media(max-width:400px){.modes svg,.save svg,#notes svg{display:none}.brand{font-size:1rem}.tools{gap:10px}.number{font-size:.75rem}.original{gap:4px}.meta{column-gap:7px}.summary{font-size:.69rem}.person{font-size:.8rem}.meta{gap:4px}.controls{gap:10px}}
 @media(prefers-reduced-motion:reduce){.flash{animation:none;outline:2px solid var(--blue)}}
 @media print{header,aside,.toolbar,.bar,footer,#wave{display:none}.columns{display:block}article{break-inside:avoid}.wrap{width:100%}body{background:#fff}.day,h3{break-after:avoid}}
